@@ -1,0 +1,265 @@
+cat << 'EOF' > Portfolio/index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayush Keshri | Developer Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --surface: #111827;
+      --surface-hover: #1a2333;
+      --border: #1f2937;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --accent-2: #22c55e;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container { max-width: 960px; margin: 0 auto; padding: 0 1.25rem; }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 0;
+      position: sticky;
+      top: 0;
+      background: rgba(11, 15, 25, 0.9);
+      backdrop-filter: blur(8px);
+      z-index: 10;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .brand { font-weight: 700; font-size: 1.1rem; color: var(--text); }
+    .brand span { color: var(--accent); }
+
+    .nav-links { display: flex; gap: 1.25rem; font-size: 0.95rem; }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: var(--text); text-decoration: none; }
+
+    .hero { padding: 4.5rem 0 3rem; }
+
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      margin-bottom: 1rem;
+    }
+
+    h1 { font-size: 2.5rem; line-height: 1.2; margin-bottom: 0.75rem; }
+    .subtitle { font-size: 1.15rem; color: var(--muted); max-width: 680px; margin-bottom: 1.75rem; }
+
+    .cta-group { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.65rem 1.2rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      transition: background 0.2s, border-color 0.2s;
+    }
+
+    .btn:hover { background: var(--surface-hover); border-color: var(--accent); text-decoration: none; }
+    .btn-primary { background: var(--accent); color: #0b0f19; border-color: var(--accent); }
+    .btn-primary:hover { background: #7dd3fc; border-color: #7dd3fc; }
+
+    section { padding: 2.5rem 0; border-top: 1px solid var(--border); }
+    h2 { font-size: 1.5rem; margin-bottom: 1.25rem; }
+
+    .skills { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+    .skill-tag {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 0.4rem 0.85rem;
+      border-radius: 6px;
+      font-size: 0.9rem;
+    }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .card h3 { font-size: 1.1rem; }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+    .card-meta { font-size: 0.82rem; color: var(--accent-2); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) { h1 { font-size: 1.9rem; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">ayush<span>.keshri</span></div>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#capstone">Capstone</a>
+          <a href="#projects">GitHub Repos</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" style="border-top: none;">
+      <div class="badge">B.Tech CSE (Batch 2026–2030) · K.R. Mangalam University</div>
+      <h1>Hi, I'm Ayush Keshri</h1>
+      <p class="subtitle">
+        B.Tech CSE Student | Python | Linux | Git | Aspiring Cybersecurity Professional.
+        Building foundational systems, shell automation, and API-driven tools.
+      </p>
+      <div class="cta-group">
+        <a class="btn btn-primary" href="https://github.com/keshriayush120-png" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="mailto:keshriayush120@gmail.com">Gmail</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>Skills &amp; Focus</h2>
+      <div class="skills">
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">Linux Administration</span>
+        <span class="skill-tag">Bash / Shell Scripting</span>
+        <span class="skill-tag">Git &amp; GitHub</span>
+        <span class="skill-tag">REST APIs</span>
+        <span class="skill-tag">HTML5 &amp; CSS3</span>
+        <span class="skill-tag">Cybersecurity Fundamentals</span>
+      </div>
+    </section>
+
+    <section id="capstone">
+      <h2>DeveloperPortfolio Capstone</h2>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <h3>Linux System Profile</h3>
+            <p>Workstation hardware inspection using <code>lscpu</code>, <code>free -h</code>, <code>lsblk</code>, and <code>uname -a</code>, plus binary number conversions.</p>
+          </div>
+          <div class="card-meta">Linux/system_profile.md</div>
+        </div>
+        <div class="card">
+          <div>
+            <h3>Automated SysInfo Script</h3>
+            <p>Executable Bash script capturing date, hostname, uptime, disk usage, and student roll number metadata.</p>
+          </div>
+          <div class="card-meta">ShellScripts/sysinfo.sh</div>
+        </div>
+        <div class="card">
+          <div>
+            <h3>GitHub API Integration</h3>
+            <p>Python script querying the GitHub REST API to pull live profile and repository metrics.</p>
+          </div>
+          <div class="card-meta">API/github_info.py</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Live GitHub Repositories</h2>
+      <div id="repo-grid" class="grid">
+        <div class="card">
+          <h3>Loading repositories...</h3>
+          <p>Fetching public repositories from GitHub for <code>keshriayush120-png</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Connect With Me</h2>
+      <p class="subtitle" style="margin-bottom: 1.25rem;">
+        Open to cybersecurity, Linux, and software development collaborations.
+      </p>
+      <div class="cta-group">
+        <a class="btn" href="mailto:keshriayush120@gmail.com">keshriayush120@gmail.com</a>
+        <a class="btn" href="https://github.com/keshriayush120-png" target="_blank" rel="noopener">github.com/keshriayush120-png</a>
+        <a class="btn" href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank" rel="noopener">LinkedIn Profile</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 Ayush Keshri · Hosted on GitHub Pages</div>
+  </footer>
+
+  <script>
+    async function loadRepos() {
+      const grid = document.getElementById("repo-grid");
+      try {
+        const res = await fetch("https://api.github.com/users/keshriayush120-png/repos?sort=updated&per_page=6");
+        if (!res.ok) throw new Error("GitHub API error");
+        const repos = await res.json();
+        if (!repos.length) {
+          grid.innerHTML = '<div class="card"><h3>No public repositories yet</h3><p>Push your DeveloperPortfolio repository to see it listed here automatically.</p></div>';
+          return;
+        }
+        grid.innerHTML = repos.map(repo => `
+          <div class="card">
+            <div>
+              <h3><a href="${repo.html_url}" target="_blank" rel="noopener">${repo.name}</a></h3>
+              <p>${repo.description ? repo.description : "No description provided."}</p>
+            </div>
+            <div class="card-meta">${repo.language ? repo.language : "Repository"} · ★ ${repo.stargazers_count}</div>
+          </div>
+        `).join("");
+      } catch (err) {
+        grid.innerHTML = `
+          <div class="card">
+            <h3>DeveloperPortfolio</h3>
+            <p>View all repositories directly on <a href="https://github.com/keshriayush120-png" target="_blank" rel="noopener">GitHub</a>.</p>
+          </div>
+        `;
+      }
+    }
+    loadRepos();
+  </script>
+</body>
+</html>
+EOF
+
