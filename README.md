@@ -9,7 +9,8 @@ cat << 'EOF' > README.md
 
 ## Connect
 - **GitHub:** [github.com/keshriayush120-png](https://github.com/keshriayush120-png)
-- **LinkedIn:** [linkedin.com/in/YOUR_LINKEDIN_USERNAME](https://www.linkedin.com/in/ayush-keshri-321493437/
+- **LinkedIn:** [linkedin.com/in/ayush-keshri-321493437/
+](https://www.linkedin.com/in/ayush-keshri-321493437/
 )
 - **Gmail:** [keshriayush120@gmail.com](mailto:keshriayush120@gmail.com)
 - **Live Portfolio (GitHub Pages):** `https://keshriayush120-png.github.io/DeveloperPortfolio/`
